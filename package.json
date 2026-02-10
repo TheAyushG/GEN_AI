@@ -1,0 +1,17 @@
+{
+  "name": "gen-ai_",
+  "version": "1.0.0",
+  "main": "LLM.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "description": "",
+  "dependencies": {
+    "@google/genai": "^1.40.0",
+    "readline-sync": "^1.4.10"
+  }
+}
