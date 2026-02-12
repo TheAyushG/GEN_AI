@@ -1,0 +1,26 @@
+{
+  "name": "gen-ai_",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/TheAyushG/GEN_AI#readme",
+  "bugs": {
+    "url": "https://github.com/TheAyushG/GEN_AI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheAyushG/GEN_AI.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "LLM.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.40.0",
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {}
+}
